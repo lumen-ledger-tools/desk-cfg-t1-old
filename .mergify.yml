@@ -1,0 +1,5 @@
+queue_rules:
+  - name: desk-t1-a
+    queue_conditions:
+      - label=desk-t1-a
+    merge_method: merge
